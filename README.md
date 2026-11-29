@@ -1,6 +1,6 @@
 # 🍔 Rockburger — Web App Interactiva
 
-Página web responsive e interactiva para el restaurante de estética rockera **Rockburger**, desarrollada con tecnologías web nativas.
+Web App interactiva y responsiva para el restaurante Rockburger con filtro de menú dinámico y reservas con localStorage.
 
 ## 🚀 Características
 - **Diseño Responsive:** Adaptado a pantallas de escritorio y dispositivos móviles mediante CSS3 y `@media queries`.
